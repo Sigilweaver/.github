@@ -4,6 +4,8 @@ Building resilient infrastructure for data and science.
 
 Sigilweaver primarily develops open-source scientific data tooling and standalone data pipelines. Our overarching goal is to ensure data remains portable, reproducible, and accessible across different ecosystems.
 
+If our projects are useful to you, starring the repos helps other people find them.
+
 ---
 
 ## Infrastructure & Tooling
